@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Tutorías - Pedido</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="codigo.js" defer></script>
+</head>
+<body>
+
+<!-- SECCIÓN: PEDIR TUTORÍA -->
+<div class="div-panel" id="panel-pedido">
+
+    <h1>PEDIR TUTORÍA</h1>
+
+    <form>
+        <p>Tema a consultar:
+            <select id="tema">
+                <option value="">-- Elegí un tema --</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="Python">Python</option>
+                <option value="HTML / CSS">HTML / CSS</option>
+                <option value="Bases de datos">Bases de datos</option>
+                <option value="Algoritmos y lógica">Algoritmos y lógica</option>
+            </select>
+        </p>
+
+        <p>Modalidad:
+            <select id="modalidad">
+                <option value="Online">Online (Google Meet)</option>
+                <option value="Presencial">Presencial</option>
+            </select>
+        </p>
+    </form>
+
+    <h2 class="subtitulo-horarios">HORARIOS DISPONIBLES</h2>
+    <div id="grilla-horarios"></div>
+
+    <br>
+    <button onclick="confirmarPedido()">CONFIRMAR PEDIDO</button>
+    <button onclick="window.location.href='index.html'">SALIR</button>
+
+    <p id="resultado-pedido" class="resultado"></p>
+
+</div>
+
+<!-- SECCIÓN: CONFIRMACIÓN -->
+<div class="div-panel" id="panel-confirmacion" style="display:none;">
+
+    <h1>¡TUTORÍA CONFIRMADA!</h1>
+
+    <div id="resumen-confirmacion" class="resumen"></div>
+
+    <br>
+    <button onclick="volverAPedido()">HACER OTRO PEDIDO</button>
+    <button onclick="window.location.href='index.html'">SALIR</button>
+
+</div>
+
+</body>
+</html>

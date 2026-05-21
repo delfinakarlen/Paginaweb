@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Tutorías</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="codigo.js" defer></script>
+</head>
+<body>
+
+<div class="div-login">
+    <h1>SISTEMA DE TUTORÍAS</h1>
+    <p class="subtitulo">Programación paso a paso</p>
+
+    <form>
+        <p>Usuario: <input type="text" id="usuario" placeholder="ingresá tu usuario"></p>
+        <p>Contraseña: <input type="password" id="clave" placeholder="ingresá tu clave"></p>
+    </form>
+
+    <button onclick="validar()">ENTRAR</button>
+    <button onclick="limpiar()">LIMPIAR</button>
+
+    <p id="msg-login" class="mensaje-error"></p>
+    <p class="hint">Demo: usuario <strong>alumno</strong> / clave <strong>1234</strong></p>
+</div>
+
+</body>
+</html>

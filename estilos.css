@@ -1,0 +1,207 @@
+/* =====================
+   GENERAL
+   ===================== */
+body {
+    background-color: #1a1a2e;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: white;
+    text-shadow: 2px 2px 4px #0077ff;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: white;
+    font-size: 18px;
+}
+
+/* =====================
+   PANTALLA LOGIN
+   ===================== */
+.div-login {
+    background-image: url("imagenes/fondo.jpg");
+    background-size: cover;
+    background-color: #16213e;
+    width: 420px;
+    min-height: 500px;
+    margin: 60px auto;
+    padding: 40px;
+    text-align: center;
+    border: 1px solid #0077ff;
+    color: white;
+    font-size: 18px;
+}
+
+.div-login input {
+    font-size: 16px;
+    padding: 6px 10px;
+    margin-top: 4px;
+    background: #0f3460;
+    border: 1px solid #0077ff;
+    color: white;
+    width: 200px;
+}
+
+.subtitulo {
+    color: #a0c4ff;
+    font-size: 15px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.hint {
+    font-size: 13px;
+    color: #a0c4ff;
+    margin-top: 15px;
+}
+
+.mensaje-error {
+    color: #ff4d4d;
+    font-size: 15px;
+    min-height: 22px;
+}
+
+
+/* =====================
+   PANTALLA SISTEMA
+   ===================== */
+.div-panel {
+    background-color: #16213e;
+    border: 1px solid #0077ff;
+    width: 700px;
+    min-height: 500px;
+    margin: 40px auto;
+    padding: 40px;
+    color: white;
+    font-size: 18px;
+}
+
+.div-panel select {
+    font-size: 16px;
+    padding: 6px 10px;
+    margin-top: 4px;
+    background: #0f3460;
+    border: 1px solid #0077ff;
+    color: white;
+    width: 260px;
+}
+
+.subtitulo-horarios {
+    margin-top: 25px;
+    margin-bottom: 12px;
+    color: #a0c4ff;
+    text-shadow: 1px 1px 3px #0077ff;
+}
+
+
+/* =====================
+   GRILLA DE HORARIOS
+   ===================== */
+#grilla-horarios {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.slot {
+    background-color: #0f3460;
+    border: 1px solid #0077ff;
+    padding: 12px 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.slot:hover {
+    background-color: #1a4a8a;
+}
+
+.slot.seleccionado {
+    background-color: #0077ff;
+    border: 2px solid #ffffff;
+}
+
+.slot.ocupado {
+    background-color: #2a2a2a;
+    border: 1px solid #555;
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.slot-dia {
+    font-size: 12px;
+    color: #a0c4ff;
+    margin-bottom: 4px;
+}
+
+.slot-hora {
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+}
+
+.slot-tutor {
+    font-size: 12px;
+    color: #a0c4ff;
+    margin-top: 4px;
+}
+
+.slot-ocupado-label {
+    font-size: 11px;
+    color: #ff4d4d;
+    margin-top: 4px;
+}
+
+
+/* =====================
+   RESULTADO Y RESUMEN
+   ===================== */
+.resultado {
+    font-size: 16px;
+    min-height: 22px;
+    margin-top: 10px;
+}
+
+.resumen {
+    background-color: #0f3460;
+    border: 1px solid #0077ff;
+    padding: 20px 25px;
+    font-size: 17px;
+    line-height: 2;
+    margin-top: 10px;
+    color: white;
+}
+
+.resumen strong {
+    color: #a0c4ff;
+}
+
+
+/* =====================
+   BOTONES
+   ===================== */
+button {
+    background-color: #0077ff;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 10px;
+    margin-top: 10px;
+    font-family: Georgia, serif;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    background-color: #0055cc;
+}
+
+button:active {
+    background-color: #003d99;
+}
